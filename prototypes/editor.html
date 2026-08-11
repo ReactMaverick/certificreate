@@ -1,0 +1,106 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Certificreate Prototype</title>
+    <link rel="stylesheet" href="theme.css" />
+  </head>
+  <body>
+    <div class="page">
+      <header class="header">
+        <div>
+          <p class="eyebrow">Certificate designer</p>
+          <h1>Live certificate editor</h1>
+        </div>
+        <div class="button-group">
+          <button class="button-secondary">Save template</button>
+          <button class="button-primary">Download PDF</button>
+        </div>
+      </header>
+
+      <div class="content">
+        <section class="panel form-panel">
+          <h2>Certificate details</h2>
+
+          <div class="field">
+            <label for="recipient">Recipient name</label>
+            <input id="recipient" type="text" value="Avery Morgan" />
+          </div>
+
+          <div class="field">
+            <label for="course">Course or achievement</label>
+            <input id="course" type="text" value="Advanced Design Systems" />
+          </div>
+
+          <div class="field-row">
+            <div class="field half">
+              <label for="date">Date</label>
+              <input id="date" type="date" value="2026-08-11" />
+            </div>
+            <div class="field half">
+              <label for="instructor">Instructor / signatory</label>
+              <input id="instructor" type="text" value="Brad Traversy" />
+            </div>
+          </div>
+
+          <div class="field">
+            <label for="template">Template</label>
+            <select id="template">
+              <option>Classic Blue Frame</option>
+              <option>Formal Seal</option>
+              <option>Heritage Crest</option>
+            </select>
+          </div>
+
+          <div class="button-group vertical">
+            <button class="button-primary">Download PNG</button>
+            <button class="button-secondary">Reset preview</button>
+          </div>
+        </section>
+
+        <section class="preview-shell panel">
+          <div class="badge">Live preview</div>
+          <div class="preview">
+            <article class="certificate">
+              <div class="certificate-frame">
+                <div class="corner top-left"></div>
+                <div class="corner top-right"></div>
+                <div class="corner bottom-left"></div>
+                <div class="corner bottom-right"></div>
+              </div>
+
+              <div class="certificate-body">
+                <div class="seal">
+                  <span>CT</span>
+                </div>
+                <p class="certificate-type">Certificate of Completion</p>
+                <h1 class="certificate-title">Presented to</h1>
+                <div class="recipient-block">
+                  <p class="recipient-label">
+                    This certificate is proudly awarded to
+                  </p>
+                  <h2 class="recipient-name">Avery Morgan</h2>
+                </div>
+                <div class="certificate-copy">
+                  <p><strong>Advanced Design Systems</strong></p>
+                  <p>Completed on August 11, 2026</p>
+                </div>
+                <div class="signatures">
+                  <div>
+                    <p>Instructor</p>
+                    <strong>Brad Traversy</strong>
+                  </div>
+                  <div>
+                    <p>Date</p>
+                    <strong>11 August 2026</strong>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+        </section>
+      </div>
+    </div>
+  </body>
+</html>
